@@ -6,10 +6,6 @@
 
 # 
 
-# Enlace en vivo: https://nota-promedio.web.app/
-
-# 
-
 # \## Función del proyecto
 
 # 
