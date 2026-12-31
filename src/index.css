@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background: linear-gradient(180deg, #4b121c 0%, #3a0d16 55%, #2a080f 100%);
+    color: #f6f2e8;
+    @apply antialiased min-h-screen;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
